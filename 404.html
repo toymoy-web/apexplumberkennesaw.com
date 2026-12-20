@@ -15,7 +15,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="/main.css" rel="stylesheet"/>
-<link href="/site.webmanifest" rel="manifest"/>
+
 <link href="/favicon.ico" rel="icon" type="image/x-icon"/>
 <link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
 <link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
@@ -170,6 +170,7 @@
  "longitude": -84.6154897
  }
 }</script>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -197,9 +198,9 @@
 <a href="/contact/">Contact</a>
 <a class="btn small" href="tel:+17702144545">☎ Call Now</a>
 </div>
-<button aria-controls="mobilemenu" aria-expanded="false" aria-label="Menu" class="hamburger" onclick="var m=document.getElementById('mobilemenu');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open);document.documentElement.style.overflow=open?'hidden':''"></button>
+<button aria-controls="mobilemenu" aria-expanded="false" aria-label="Menu" class="hamburger" onclick="var m=document.getElementById('mobilemenu');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open);document.documentElement.style.overflow=open?'hidden':''" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div></nav>
-<div class="mobile-menu" id="mobilemenu">
+<div class="mobile-menu" id="mobilemenu"><button type="button" data-close-fit="true" data-new-close="true" aria-label="Close menu" onclick="document.querySelector('button[data-menu-fit]').click()">Close menu</button>
 <p class="mm-label">Top Services</p>
 <a href="/water-heater-installation-replacement/">Water Heater Installation &amp; Replacement</a><a href="/tankless-water-heater-service/">Tankless Water Heater Service</a><a href="/drain-cleaning-unclogging/">Drain Cleaning &amp; Unclogging</a>
 <a href="/services/">All Services →</a>
